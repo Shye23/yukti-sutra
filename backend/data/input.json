@@ -1,0 +1,39 @@
+{
+  "team_members": [
+    {
+      "name": "Shweta",
+      "skills": {
+        "C++": 0.9,
+        "ML": 0.8
+      },
+      "availability": 15,
+      "workload": 0.4
+    },
+    {
+      "name": "Aditi",
+      "skills": {
+        "DSA": 0.8,
+        "Python": 0.6
+      },
+      "availability": 10,
+      "workload": 0.3
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Graph Module",
+      "requirements": {
+        "C++": 0.8,
+        "DSA": 0.7
+      },
+      "effort": 8
+    },
+    {
+      "title": "AI Logic",
+      "requirements": {
+        "ML": 0.9
+      },
+      "effort": 10
+    }
+  ]
+}

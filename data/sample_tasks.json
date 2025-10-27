@@ -1,0 +1,142 @@
+[
+  {
+    "task_id": "SALES-001",
+    "title": "Sales Analysis Model Development - Project Lead",
+    "project": "Sales Analysis Model Development",
+    "requirements": {"Python": 5, "Machine Learning": 5, "Leadership": 4, "Data Analysis": 4},
+    "effort": 40,
+    "required_role": "Project Lead",
+    "priority": "High",
+    "min_experience": 6
+  },
+  {
+    "task_id": "SALES-002",
+    "title": "Data Collection and Preprocessing",
+    "project": "Sales Analysis Model Development",
+    "requirements": {"Python": 4, "Data Analysis": 4, "SQL": 3},
+    "effort": 25,
+    "required_role": "Data Analyst",
+    "priority": "High",
+    "min_experience": 2
+  },
+  {
+    "task_id": "SALES-003",
+    "title": "Model Training and Optimization",
+    "project": "Sales Analysis Model Development",
+    "requirements": {"Python": 4, "Machine Learning": 5, "TensorFlow": 4},
+    "effort": 35,
+    "required_role": "ML Engineer",
+    "priority": "High",
+    "min_experience": 3
+  },
+  {
+    "task_id": "SALES-004",
+    "title": "Results Visualization Dashboard",
+    "project": "Sales Analysis Model Development",
+    "requirements": {"Python": 3, "Visualization": 4, "Tableau": 4},
+    "effort": 20,
+    "required_role": "Data Analyst",
+    "priority": "Medium",
+    "min_experience": 2
+  },
+  {
+    "task_id": "DASH-001",
+    "title": "Customer Dashboard - Project Lead",
+    "project": "Customer Dashboard",
+    "requirements": {"JavaScript": 5, "React": 5, "Leadership": 4, "UI/UX Design": 3},
+    "effort": 35,
+    "required_role": "Project Lead",
+    "priority": "High",
+    "min_experience": 5
+  },
+  {
+    "task_id": "DASH-002",
+    "title": "Frontend UI Component Development",
+    "project": "Customer Dashboard",
+    "requirements": {"React": 4, "JavaScript": 4, "CSS": 4},
+    "effort": 30,
+    "required_role": "Frontend Developer",
+    "priority": "High",
+    "min_experience": 2
+  },
+  {
+    "task_id": "DASH-003",
+    "title": "Backend API Integration",
+    "project": "Customer Dashboard",
+    "requirements": {"Node.js": 4, "REST APIs": 4, "JavaScript": 4},
+    "effort": 25,
+    "required_role": "Backend Developer",
+    "priority": "High",
+    "min_experience": 3
+  },
+  {
+    "task_id": "DASH-004",
+    "title": "UI/UX Design and Prototyping",
+    "project": "Customer Dashboard",
+    "requirements": {"UI/UX Design": 5, "Figma": 5, "CSS": 3},
+    "effort": 20,
+    "required_role": "Designer",
+    "priority": "Medium",
+    "min_experience": 3
+  },
+  {
+    "task_id": "DASH-005",
+    "title": "Database Schema Design",
+    "project": "Customer Dashboard",
+    "requirements": {"SQL": 4, "PostgreSQL": 4, "Data Analysis": 3},
+    "effort": 15,
+    "required_role": "Database Developer",
+    "priority": "High",
+    "min_experience": 3
+  },
+  {
+    "task_id": "INFRA-001",
+    "title": "DevOps Infrastructure - Project Lead",
+    "project": "DevOps Infrastructure",
+    "requirements": {"DevOps": 5, "Cloud Architecture": 5, "Leadership": 4, "AWS": 4},
+    "effort": 40,
+    "required_role": "Project Lead",
+    "priority": "High",
+    "min_experience": 7
+  },
+  {
+    "task_id": "INFRA-002",
+    "title": "CI/CD Pipeline Setup",
+    "project": "DevOps Infrastructure",
+    "requirements": {"DevOps": 4, "CI/CD": 4, "Jenkins": 3, "Docker": 3},
+    "effort": 30,
+    "required_role": "DevOps Engineer",
+    "priority": "High",
+    "min_experience": 3
+  },
+  {
+    "task_id": "INFRA-003",
+    "title": "Container Orchestration with Kubernetes",
+    "project": "DevOps Infrastructure",
+    "requirements": {"Kubernetes": 5, "Docker": 4, "DevOps": 4},
+    "effort": 35,
+    "required_role": "DevOps Engineer",
+    "priority": "High",
+    "min_experience": 4
+  },
+  {
+    "task_id": "INFRA-004",
+    "title": "AWS Cloud Infrastructure Setup",
+    "project": "DevOps Infrastructure",
+    "requirements": {"AWS": 5, "Cloud Architecture": 4, "Terraform": 3},
+    "effort": 28,
+    "required_role": "Cloud Engineer",
+    "priority": "Medium",
+    "min_experience": 3
+  },
+  {
+    "task_id": "INFRA-005",
+    "title": "Monitoring and Logging Setup",
+    "project": "DevOps Infrastructure",
+    "requirements": {"DevOps": 3, "Linux": 4, "Docker": 3},
+    "effort": 18,
+    "required_role": "DevOps Engineer",
+    "priority": "Medium",
+    "min_experience": 2
+  }
+]
