@@ -5,6 +5,8 @@ Calculates accuracy, precision, recall, F1-score, and generates confusion matrix
 
 import numpy as np
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
+import matplotlib
+matplotlib.use('Agg')  # Use non-interactive backend
 import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd

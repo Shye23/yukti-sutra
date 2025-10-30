@@ -1,5 +1,5 @@
 import unittest
-from backend.app.algorithms.heuristic import calculate_score
+from app.algorithms.heuristic import calculate_score
 
 class TestHeuristicFunctions(unittest.TestCase):
 

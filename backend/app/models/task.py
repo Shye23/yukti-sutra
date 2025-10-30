@@ -12,5 +12,10 @@ class Task:
         """Check if this task requires a project lead."""
         return self.required_role and "Lead" in self.required_role
 
+    def get_requirement_proficiency(self, skill):
+        """Get the required proficiency level for a specific skill.
+        Returns the proficiency value or None if skill not required."""
+        return self.requirements.get(skill)
+
     def __repr__(self):
         return f"Task(title={self.title}, requirements={self.requirements}, effort={self.effort}, role={self.required_role}, priority={self.priority})"

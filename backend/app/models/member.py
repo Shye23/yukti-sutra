@@ -33,5 +33,10 @@ class Member:
         required_rank = seniority_rank.get(required_seniority, 0)
         return member_rank >= required_rank
 
+    def get_skill_proficiency(self, skill):
+        """Get the proficiency level for a specific skill.
+        Returns the proficiency value or None if skill not found."""
+        return self.skills.get(skill)
+
     def __repr__(self):
         return f"Member(name={self.name}, skills={self.skills}, availability={self.availability}, workload={self.workload}, experience={self.experience}, seniority={self.seniority})"
