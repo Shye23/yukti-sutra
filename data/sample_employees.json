@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "name": "Alice Chen",
+    "name": "Shweta Yeola",
     "skills": {"Python": 5, "Machine Learning": 5, "SQL": 4, "Data Analysis": 4, "Leadership": 5},
     "availability": 40,
     "workload": 0.3,
@@ -10,7 +10,7 @@
   },
   {
     "id": 2,
-    "name": "Bob Martinez",
+    "name": "Aditi Shastri",
     "skills": {"JavaScript": 5, "React": 5, "Node.js": 4, "CSS": 4, "Leadership": 4},
     "availability": 40,
     "workload": 0.2,
@@ -19,7 +19,7 @@
   },
   {
     "id": 3,
-    "name": "Charlie Thompson",
+    "name": "Nikita Phuke",
     "skills": {"DevOps": 5, "Docker": 5, "Kubernetes": 5, "CI/CD": 4, "Leadership": 4},
     "availability": 40,
     "workload": 0.25,
@@ -28,7 +28,7 @@
   },
   {
     "id": 4,
-    "name": "Diana Patel",
+    "name": "Vedika Shinde",
     "skills": {"Data Analysis": 5, "Python": 5, "Pandas": 5, "Visualization": 4, "SQL": 4},
     "availability": 35,
     "workload": 0.15,
@@ -37,7 +37,7 @@
   },
   {
     "id": 5,
-    "name": "Ethan Kim",
+    "name": "Manasi Wagh",
     "skills": {"Python": 4, "Machine Learning": 4, "TensorFlow": 3, "Data Analysis": 3},
     "availability": 40,
     "workload": 0.1,
@@ -46,7 +46,7 @@
   },
   {
     "id": 6,
-    "name": "Fiona Roberts",
+    "name": "Mansi Jadhav",
     "skills": {"JavaScript": 4, "React": 4, "TypeScript": 4, "CSS": 3},
     "availability": 35,
     "workload": 0.2,
@@ -55,7 +55,7 @@
   },
   {
     "id": 7,
-    "name": "George Wilson",
+    "name": "Himani Mahajan",
     "skills": {"Java": 5, "Spring Boot": 5, "SQL": 4, "Microservices": 4},
     "availability": 40,
     "workload": 0.3,
@@ -64,7 +64,7 @@
   },
   {
     "id": 8,
-    "name": "Hannah Lee",
+    "name": "Khushi Ostwal",
     "skills": {"Python": 3, "Data Analysis": 3, "SQL": 3, "Excel": 4},
     "availability": 30,
     "workload": 0.05,
@@ -73,7 +73,7 @@
   },
   {
     "id": 9,
-    "name": "Ian Foster",
+    "name": "Anushka Paithankar",
     "skills": {"DevOps": 4, "AWS": 4, "Docker": 4, "Terraform": 3},
     "availability": 35,
     "workload": 0.15,
@@ -82,7 +82,7 @@
   },
   {
     "id": 10,
-    "name": "Jessica Brown",
+    "name": "Sakshi Kadam",
     "skills": {"JavaScript": 3, "React": 3, "HTML": 4, "CSS": 4},
     "availability": 40,
     "workload": 0.1,
@@ -91,7 +91,7 @@
   },
   {
     "id": 11,
-    "name": "Kevin Zhang",
+    "name": "Deepali Patil",
     "skills": {"Python": 5, "Django": 5, "PostgreSQL": 4, "REST APIs": 5},
     "availability": 40,
     "workload": 0.2,
@@ -100,7 +100,7 @@
   },
   {
     "id": 12,
-    "name": "Laura Singh",
+    "name": "Aryan Burhade",
     "skills": {"Machine Learning": 4, "Python": 4, "Scikit-learn": 4, "Statistics": 4},
     "availability": 35,
     "workload": 0.25,
@@ -109,7 +109,7 @@
   },
   {
     "id": 13,
-    "name": "Michael O'Brien",
+    "name": "Soham Borse",
     "skills": {"Java": 3, "Spring Boot": 3, "SQL": 3, "Git": 4},
     "availability": 40,
     "workload": 0.05,
@@ -118,7 +118,7 @@
   },
   {
     "id": 14,
-    "name": "Nina Gupta",
+    "name": "Deva Daundkar",
     "skills": {"UI/UX Design": 5, "Figma": 5, "CSS": 4, "JavaScript": 3},
     "availability": 30,
     "workload": 0.3,
@@ -127,7 +127,7 @@
   },
   {
     "id": 15,
-    "name": "Oscar Rodriguez",
+    "name": "Prathamesh Warade",
     "skills": {"DevOps": 3, "Jenkins": 3, "Docker": 3, "Linux": 4},
     "availability": 35,
     "workload": 0.1,
@@ -136,7 +136,7 @@
   },
   {
     "id": 16,
-    "name": "Priya Sharma",
+    "name": "Aishwarya Sahane",
     "skills": {"Data Analysis": 4, "Tableau": 5, "SQL": 4, "Python": 3},
     "availability": 30,
     "workload": 0.2,
@@ -145,7 +145,7 @@
   },
   {
     "id": 17,
-    "name": "Quinn Davis",
+    "name": "Aditya Pawar",
     "skills": {"Python": 4, "FastAPI": 4, "MongoDB": 4, "Redis": 3},
     "availability": 40,
     "workload": 0.15,
@@ -154,7 +154,7 @@
   },
   {
     "id": 18,
-    "name": "Rachel Green",
+    "name": "Prasad Desale",
     "skills": {"JavaScript": 2, "HTML": 3, "CSS": 3, "Git": 3},
     "availability": 35,
     "workload": 0.05,
@@ -163,7 +163,7 @@
   },
   {
     "id": 19,
-    "name": "Samuel Johnson",
+    "name": "Prathamesh Bari",
     "skills": {"Python": 5, "TensorFlow": 5, "Deep Learning": 5, "NLP": 4},
     "availability": 40,
     "workload": 0.35,
@@ -172,7 +172,7 @@
   },
   {
     "id": 20,
-    "name": "Tara Mitchell",
+    "name": "Sumit Sonawane",
     "skills": {"React": 4, "TypeScript": 4, "Node.js": 4, "GraphQL": 3},
     "availability": 40,
     "workload": 0.2,
@@ -181,7 +181,7 @@
   },
   {
     "id": 21,
-    "name": "Uma Krishnan",
+    "name": "Vaibhav Patil",
     "skills": {"Data Analysis": 3, "Python": 3, "Pandas": 3, "SQL": 4},
     "availability": 30,
     "workload": 0.1,
@@ -190,7 +190,7 @@
   },
   {
     "id": 22,
-    "name": "Victor Chang",
+    "name": "Darshan Pawar",
     "skills": {"AWS": 5, "Cloud Architecture": 5, "DevOps": 4, "Leadership": 5},
     "availability": 40,
     "workload": 0.4,
@@ -199,7 +199,7 @@
   },
   {
     "id": 23,
-    "name": "Wendy Liu",
+    "name": "Vaishnavi Dhone",
     "skills": {"Java": 4, "Microservices": 4, "Kafka": 4, "SQL": 4},
     "availability": 35,
     "workload": 0.25,
@@ -208,7 +208,7 @@
   },
   {
     "id": 24,
-    "name": "Xavier Adams",
+    "name": "Anjali Lad",
     "skills": {"Python": 3, "Flask": 3, "SQL": 3, "HTML": 3},
     "availability": 40,
     "workload": 0.05,
@@ -217,7 +217,7 @@
   },
   {
     "id": 25,
-    "name": "Yuki Tanaka",
+    "name": "Jatin Shewale",
     "skills": {"Machine Learning": 5, "Python": 5, "Computer Vision": 5, "OpenCV": 4},
     "availability": 40,
     "workload": 0.3,
